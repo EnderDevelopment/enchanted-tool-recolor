@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <!-- Paper-like "zmianka" with TXT note, 16x16 pixel texture -->
+  <rect x="0" y="0" width="16" height="16" fill="#f5f0dc"/>
+  <!-- torn/crease shading -->
+  <rect x="0" y="0" width="16" height="1" fill="#d8d0b0"/>
+  <rect x="15" y="0" width="1" height="16" fill="#d8d0b0"/>
+  <rect x="0" y="15" width="16" height="1" fill="#d8d0b0"/>
+  <rect x="0" y="0" width="1" height="16" fill="#d8d0b0"/>
+  <rect x="4" y="7" width="8" height="1" fill="#5a3e2b"/>
+  <rect x="3" y="4" width="6" height="1" fill="#814335"/>
+  <rect x="3" y="5" width="6" height="1" fill="#814335"/>
+  <rect x="4" y="10" width="7" height="1" fill="#5a3e2b"/>
+  <rect x="5" y="12" width="5" height="1" fill="#5a3e2b"/>
+</svg>

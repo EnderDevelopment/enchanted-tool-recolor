@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" shape-rendering="crispEdges">
+  <!-- Minecraft-style GUI: Enchant Chance Settings (fake item "zmianka" panel) -->
+  <rect x="0" y="0" width="512" height="512" fill="#c6c6c6"/>
+  <!-- border -->
+  <rect x="0" y="0" width="512" height="8" fill="#555555"/>
+  <rect x="0" y="504" width="512" height="8" fill="#555555"/>
+  <rect x="0" y="0" width="8" height="512" fill="#555555"/>
+  <rect x="504" y="0" width="8" height="512" fill="#555555"/>
+  <rect x="8" y="8" width="496" height="4" fill="#ffffff" opacity="0.4"/>
+  <rect x="8" y="8" width="4" height="496" fill="#ffffff" opacity="0.4"/>
+
+  <!-- Title -->
+  <text x="256" y="34" font-family="monospace" font-size="20" font-weight="bold" fill="#3f3f3f" text-anchor="middle">Zmianka - Ustaw Szanse</text>
+  <text x="256" y="52" font-family="monospace" font-size="12" fill="#404040" text-anchor="middle">wpisz liczbe: wieksza liczba = wiekszy % szansy na mioeczu</text>
+
+  <!-- enchant rows: icon slot, name, level boxes -->
+  <!-- Row 1: OSTRZENIE (Sharpness) -->
+  <g>
+    <rect x="24" y="68" width="28" height="28" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="27" y="71" width="22" height="22" fill="#d8d8d8"/>
+    <path d="M30 88 L38 74 L46 80 L38 93 Z" fill="#5fa8d3"/>
+    <text x="64" y="88" font-family="monospace" font-size="16" fill="#2b2b2b">Ostrzenie</text>
+    <rect x="200" y="70" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="230" y="87" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">2</text>
+    <rect x="300" y="70" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="330" y="87" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">1</text>
+    <text x="380" y="87" font-family="monospace" font-size="13" fill="#a0a0a0">&lt;- mniejsza</text>
+  </g>
+
+  <!-- Row 2: OCIEPLANIE -->
+  <g>
+    <rect x="24" y="108" width="28" height="28" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="27" y="111" width="22" height="22" fill="#d8d8d8"/>
+    <path d="M28 132 L38 111 L48 132 Z" fill="#e25822"/>
+    <text x="64" y="128" font-family="monospace" font-size="16" fill="#2b2b2b">Ocieplanie</text>
+    <rect x="200" y="110" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="230" y="127" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">3</text>
+    <rect x="300" y="110" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="330" y="127" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">5</text>
+    <text x="380" y="127" font-family="monospace" font-size="13" fill="#a0a0a0">&lt;- wieksza</text>
+  </g>
+
+  <!-- Row 3: ZLOBLIWOSC -->
+  <g>
+    <rect x="24" y="148" width="28" height="28" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="27" y="151" width="22" height="22" fill="#d8d8d8"/>
+    <circle cx="38" cy="162" r="8" fill="#7b2fbe"/>
+    <text x="64" y="168" font-family="monospace" font-size="16" fill="#2b2b2b">Zlobliwosc</text>
+    <rect x="200" y="150" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="230" y="167" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">1</text>
+    <rect x="300" y="150" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="330" y="167" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">1</text>
+    <text x="380" y="167" font-family="monospace" font-size="13" fill="#a0a0a0">= rowne</text>
+  </g>
+
+  <!-- Row 4: ODBICIE -->
+  <g>
+    <rect x="24" y="188" width="28" height="28" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="27" y="191" width="22" height="22" fill="#d8d8d8"/>
+    <path d="M30 196 L46 196 L46 208 L38 200 L30 208 Z" fill="#c0c0c0"/>
+    <text x="64" y="208" font-family="monospace" font-size="16" fill="#2b2b2b">Odbicie</text>
+    <rect x="200" y="190" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="230" y="207" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">4</text>
+    <rect x="300" y="190" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="330" y="207" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">2</text>
+    <text x="380" y="207" font-family="monospace" font-size="13" fill="#a0a0a0">&lt;- mniejsza</text>
+  </g>
+
+  <!-- Row 5: NAPRAWA -->
+  <g>
+    <rect x="24" y="228" width="28" height="28" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="27" y="231" width="22" height="22" fill="#d8d8d8"/>
+    <circle cx="38" cy="242" r="8" fill="#5bd75b"/>
+    <text x="64" y="248" font-family="monospace" font-size="16" fill="#2b2b2b">Naprawa</text>
+    <rect x="200" y="230" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="230" y="247" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">1</text>
+    <rect x="300" y="230" width="60" height="24" fill="#000000" stroke="#373737"/>
+    <text x="330" y="247" font-family="monospace" font-size="14" fill="#54fb54" text-anchor="middle">7</text>
+    <text x="380" y="247" font-family="monospace" font-size="13" fill="#a0a0a0">&lt;- wieksza</text>
+  </g>
+
+  <!-- Column labels -->
+  <text x="230" y="272" font-family="monospace" font-size="12" fill="#3f3f3f" text-anchor="middle">SZANSA 1</text>
+  <text x="330" y="272" font-family="monospace" font-size="12" fill="#3f3f3f" text-anchor="middle">SZANSA 2</text>
+
+  <!-- player inventory grid -->
+  <g>
+    <rect x="56" y="312" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="104" y="312" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="152" y="312" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="200" y="312" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="248" y="312" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="296" y="312" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="344" y="312" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="392" y="312" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <!-- the fake "zmianka" item in slot -->
+    <rect x="60" y="316" width="32" height="32" fill="#f5f0dc"/>
+    <text x="76" y="338" font-family="monospace" font-size="11" fill="#5a3e2b" text-anchor="middle">TXT</text>
+    <rect x="60" y="316" width="32" height="32" fill="none" stroke="#814335"/>
+    <text x="92" y="316" font-family="monospace" font-size="13" fill="#ffffff" stroke="#3f3f3f">64</text>
+    <!-- anvil in second slot -->
+    <rect x="108" y="316" width="32" height="32" fill="#494949"/>
+    <rect x="120" y="322" width="8" height="20" fill="#8a8a8a"/>
+    <rect x="112" y="334" width="24" height="6" fill="#8a8a8a"/>
+  </g>
+
+  <!-- hotbar -->
+  <g>
+    <rect x="56" y="368" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="104" y="368" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="152" y="368" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="200" y="368" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="248" y="368" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="296" y="368" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="344" y="368" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <rect x="392" y="368" width="40" height="40" fill="#8b8b8b" stroke="#373737"/>
+    <!-- sword with enchants -->
+    <rect x="252" y="372" width="32" height="32" fill="#8b8b8b"/>
+    <path d="M256 396 L272 376 L280 380 L264 400 Z" fill="#7fd8e8"/>
+    <path d="M256 400 L264 398 L258 394 Z" fill="#6b4423"/>
+    <text x="288" y="372" font-family="monospace" font-size="12" fill="#54fb54">+3 DMG</text>
+  </g>
+
+  <!-- info bar -->
+  <rect x="24" y="440" width="464" height="48" fill="#000000" opacity="0.75"/>
+  <text x="36" y="460" font-family="monospace" font-size="13" fill="#54fb54">Zmianka [TXT]: szanse zapisane.</text>
+  <text x="36" y="478" font-family="monospace" font-size="13" fill="#aaaaaa">Napisz 2 w pierwszej = 2% wiecej na mioeczu slot 1.</text>
+</svg>
